@@ -1,0 +1,1 @@
+export { videosDescription } from './videos';
